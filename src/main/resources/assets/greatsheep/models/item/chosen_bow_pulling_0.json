@@ -1,0 +1,6 @@
+{
+ "parent": "item/bow",
+ "textures": {
+  "layer0": "greatsheep:item/chosen_bow_pulling_0"
+ }
+}

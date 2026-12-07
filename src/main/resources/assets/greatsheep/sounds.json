@@ -1,0 +1,27 @@
+{
+ "boss_theme_1": {
+  "sounds": [
+   {
+    "name": "greatsheep:boss_theme_1",
+    "stream": true
+   }
+  ],
+  "subtitle": "subtitles.greatsheep.theme"
+ },
+ "boss_theme_2": {
+  "sounds": [
+   {
+    "name": "greatsheep:boss_theme_2",
+    "stream": true
+   }
+  ]
+ },
+ "boss_theme_3": {
+  "sounds": [
+   {
+    "name": "greatsheep:boss_theme_3",
+    "stream": true
+   }
+  ]
+ }
+}
